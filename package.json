@@ -2,6 +2,7 @@
   "name": "winnipeg-pulse",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Live map of Winnipeg traffic, transit, cameras and incidents, built on free and open data.",
   "type": "module",
   "engines": {

@@ -113,3 +113,8 @@ Canada Data Servers End-use Licence. Map data © OpenStreetMap contributors.
 - Manitoba 511 / OpenMB: <https://www.manitoba511.ca>
 - Environment and Climate Change Canada: <https://api.weather.gc.ca>
 - Winnipeg Transit: <https://api.winnipegtransit.com>
+
+## Licence
+
+The code is under the [MIT License](LICENSE). The data belongs to its sources and
+keeps their licences, listed above.
