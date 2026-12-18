@@ -1,0 +1,12 @@
+{
+  "name": "Winnipeg Pulse",
+  "short_name": "Wpg Pulse",
+  "description": "Live map of Winnipeg traffic, transit, cameras and incidents.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1418",
+  "theme_color": "#0d1418",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

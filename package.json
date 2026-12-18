@@ -1,0 +1,22 @@
+{
+  "name": "winnipeg-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live map of Winnipeg traffic, transit, cameras and incidents, built on free and open data.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch server/index.js"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "maplibre-gl": "^5.0.0"
+  },
+  "devDependencies": {
+    "railway": "^3.12.0"
+  }
+}

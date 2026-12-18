@@ -1,0 +1,13 @@
+node_modules/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local agent tooling and working notes
+.claude/
+.scratch/
+CLAUDE.md
+docs/agents/

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Winnipeg Pulse — live traffic, transit, cameras and incidents</title>
+  <meta name="description" content="A live map of Winnipeg: traffic speeds, buses, highway cameras, road closures and collisions, refreshed every minute from open data.">
+  <meta name="theme-color" content="#0d1418">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/app.webmanifest">
+  <link rel="preload" href="/vendor/fonts/barlow-condensed/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/vendor/fonts/barlow/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <a class="skip" href="#feed">Skip to live feed</a>
+
+  <div id="map" aria-label="Map of Winnipeg"></div>
+  <div id="map-tip" class="map-tip" hidden></div>
+
+  <div class="dock">
+    <header class="brand card">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M3 21h7l3-9 6 18 5-13 3 4h10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="brand-text">
+        <h1>Winnipeg Pulse</h1>
+        <button class="live" id="live" type="button" title="Refresh now" aria-live="polite">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="live-text">Connecting…</span>
+        </button>
+      </div>
+      <button class="weather" id="weather" type="button" hidden aria-label="Weather"></button>
+    </header>
+
+    <nav class="layers" id="layers" aria-label="Map layers"></nav>
+
+    <section class="feed card" id="feed" aria-label="Live feed">
+      <div class="sheet-grip" id="sheet-grip" role="button" tabindex="0" aria-label="Expand or collapse the live feed">
+        <span class="grip-bar" aria-hidden="true"></span>
+        <p class="grip-summary" id="grip-summary">Loading live data…</p>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Feed sections"></div>
+      <div class="feed-body" id="feed-body" tabindex="-1"></div>
+      <div class="detail" id="detail" hidden></div>
+    </section>
+  </div>
+
+  <div class="map-tools" id="map-tools">
+    <button type="button" class="tool" id="tool-home" title="Whole city" aria-label="Show the whole city"></button>
+    <button type="button" class="tool" id="tool-theme" title="Light or dark map" aria-label="Switch between light and dark"></button>
+    <button type="button" class="tool" id="tool-share" title="Copy a link to this view" aria-label="Copy a link to this view"></button>
+    <button type="button" class="tool" id="tool-sources" title="Data sources and feed health" aria-label="Data sources and feed health"></button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <dialog class="modal" id="modal">
+    <div class="modal-inner" id="modal-inner"></div>
+  </dialog>
+
+  <noscript><p class="noscript">Winnipeg Pulse needs JavaScript to draw the live map.</p></noscript>
+
+  <script src="/vendor/maplibre-gl.js"></script>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

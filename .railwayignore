@@ -1,0 +1,9 @@
+# Never upload local secrets, editor state or installed packages.
+.env
+.env.*
+!.env.example
+.claude/
+node_modules/
+.scratch/
+docs/
+CLAUDE.md
